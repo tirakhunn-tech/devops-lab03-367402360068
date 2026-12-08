@@ -77,3 +77,8 @@
 * 52d6f93 (tag: v1.0.0) docs: เพิ่มวิธีรันเทสต์ใน README
 * 7658078 test: เพิ่ม unit test และ .gitignore
 * 4fe355d feat: เพิ่มฟังก์ชัน add และ subtract
+```
+
+## Q6.2
+- commit ที่ทำให้เทสต์พังในส่วนที่ 3.3 จะถูกตรวจพบเมื่อมีการ push commit ดังกล่าวไปยัง repository บน GitHub แล้ว workflow ของ GitHub Actions รันคำสั่ง python -m unittest และผลลัพธ์ไม่ผ่าน (exit code ไม่เป็น 0 / test failed) ทำให้สถานะของ workflow แสดงว่าล้มเหลวทันทีหลังรันเสร็จ
+- ทีมจะรู้ได้ว่าใครเป็นผู้ commit ได้จากข้อมูลผู้เขียนและผู้ commit ที่ผูกอยู่กับ commit นั้นใน Git และ GitHub (เช่น ชื่อและอีเมลจาก git config user.name / user.email รวมถึงหน้า Commits, `git log` และ `git blame`) ทำให้ตรวจสอบย้อนกลับถึงผู้แก้ไขได้ทันที
